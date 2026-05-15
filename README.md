@@ -105,7 +105,7 @@ The AI Trader Multi-Agent Crew is a full-stack application that leverages CrewAI
 ## 📁 Project Structure
 
 ```
-AITraderMultiAgentCrew/
+ai-trader-agent-crew/
 ├── Backend/                    # Python backend
 │   ├── app.py                 # FastAPI main application
 │   ├── L6_collaboration_financial_analysis.py  # CrewAI agents
