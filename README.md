@@ -1,3 +1,5 @@
+[![MseeP.ai Security Assessment Badge](https://mseep.net/pr/da-ros-ai-trader-agent-crew-badge.png)](https://mseep.ai/app/da-ros-ai-trader-agent-crew)
+
 # AI Trader Multi-Agent Crew
 
 A sophisticated financial trading analysis platform that orchestrates specialized AI agents for intelligent trading decisions. This application combines real-time market data analysis, risk assessment, strategy development, and execution planning through a multi-agent AI system and a MCP Server.
